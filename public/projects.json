@@ -10,5 +10,11 @@
     "slug": "ecosystem",
     "description": "Simulação de um ecossistema com predadores, presas e recursos numa cadeia alimentar interativa",
     "thumbnail": "thumbnails/ecosystem.png"
+  },
+  {
+    "title": "diorama do tempo",
+    "slug": "diorama",
+    "description": "Um quintal iluminado pelo Sol de qualquer hora, dia e lugar da Terra, com o céu, as sombras e as estrelas calculados pela física",
+    "thumbnail": "thumbnails/diorama.png"
   }
 ]
